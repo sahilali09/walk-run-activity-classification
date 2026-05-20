@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Ignore raw datasets
+data/*.csv
+data/*.zip
+
+# Ignore very large model checkpoints only
+models/*.h5
+models/*.pkl
+models/*.json
+models/*.txt
